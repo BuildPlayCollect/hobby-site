@@ -68,20 +68,21 @@ const TYPES = [['', 'All'], ['Unit', 'Units'], ['Spell', 'Spells'], ['Gear', 'Ge
       <h2>3. Add cards</h2>
       <form class="db-filters" data-db-filters role="search">
         <label class="db-q"><span class="sr-only">Find a card</span><input type="search" name="q" placeholder="Find a card by name or text" autocomplete="off" /></label>
+        <p class="db-hint db-multi">Tip: tap more than one button to mix filters, like Units and Spells, or 2 and 3 cost.</p>
         <div class="db-types" role="group" aria-label="Card type">
           {TYPES.map(([v, label], i) => (
-            <label><input type="radio" name="type" value={v} checked={i === 0} /> {label}<small data-db-tcount={v}></small></label>
+            <label><input type="checkbox" name="type" value={v} checked={i === 0} /> {label}<small data-db-tcount={v}></small></label>
           ))}
         </div>
         <div class="db-types db-doms" role="group" aria-label="Colour">
-          <label><input type="radio" name="dom" value="" checked /> All colours</label>
+          <label><input type="checkbox" name="dom" value="" checked /> All colours</label>
           {[...DOMAINS, 'Colorless'].map((d) => (
-            <label data-db-dom={d}><input type="radio" name="dom" value={d} /><i style={`background:${DOMAIN_COLOURS[d]}`}></i>{d === 'Colorless' ? 'No colour' : d}</label>
+            <label data-db-dom={d}><input type="checkbox" name="dom" value={d} /><i style={`background:${DOMAIN_COLOURS[d]}`}></i>{d === 'Colorless' ? 'No colour' : d}</label>
           ))}
         </div>
         <div class="db-types db-costs" role="group" aria-label="Energy cost">
           {COSTS.map(([v, label], i) => (
-            <label><input type="radio" name="cost" value={v} checked={i === 0} /> {label}</label>
+            <label><input type="checkbox" name="cost" value={v} checked={i === 0} /> {label}</label>
           ))}
         </div>
       </form>
@@ -273,23 +274,35 @@ const TYPES = [['', 'All'], ['Unit', 'Units'], ['Spell', 'Spells'], ['Gear', 'Ge
     shown += next.length;
     more.hidden = shown >= pool.length;
   }
+  // Filter rows are checkboxes so you can pick more than one. "All" (value "") is the reset:
+  // ticking it clears the others, ticking any other clears "All", and an empty row goes back to "All".
+  const picked = (f: FormData, name: string) => f.getAll(name).map(String).filter(Boolean);
+  function tidyGroup(name: string, changed?: HTMLInputElement) {
+    const boxes = [...filters.querySelectorAll<HTMLInputElement>(`input[name="${name}"]`)];
+    const all = boxes.find((b) => b.value === '')!;
+    if (changed === all && all.checked) boxes.forEach((b) => { if (b !== all) b.checked = false; });
+    else if (changed && changed.checked) all.checked = false;
+    if (!boxes.some((b) => b.checked)) all.checked = true;
+  }
   function filterPool() {
     if (!legend()) { pool = []; countEl.textContent = 'Pick a Legend to see the cards your deck can use.'; renderPool(true); return; }
     const f = new FormData(filters);
     const words = norm(String(f.get('q') ?? '')).split(/\s+/).filter(Boolean);
-    const type = String(f.get('type') ?? '');
+    const types = picked(f, 'type');
     // Colour buttons: only show the Legend's own colours (plus No colour); other colours could never match.
     const L0 = legend()!;
     for (const lab of filters.querySelectorAll<HTMLElement>('[data-db-dom]')) {
       const d = lab.dataset.dbDom!;
       lab.hidden = d !== 'Colorless' && !L0.d.includes(d);
       const r = lab.querySelector('input')!;
-      if (lab.hidden && r.checked) (filters.querySelector<HTMLInputElement>('input[name="dom"][value=""]')!).checked = true;
+      if (lab.hidden && r.checked) r.checked = false;
     }
-    const dom = String(new FormData(filters).get('dom') ?? '');
-    const [lo, hi] = String(f.get('cost') ?? '').split('-').map(Number);
-    const costOk = (c: Card) => !String(f.get('cost') ?? '') || (c.e != null && c.e >= lo && c.e <= (hi ?? lo));
-    const matches = (c: Card) => (!type || c.t === type) && (!dom || c.d.includes(dom)) && costOk(c) && words.every((w) => norm(`${c.n} ${c.x} ${c.t}`).includes(w));
+    tidyGroup('dom');
+    const doms = picked(new FormData(filters), 'dom');
+    const ranges = picked(f, 'cost').map((v) => { const [lo, hi] = v.split('-').map(Number); return [lo, hi ?? lo]; });
+    const costOk = (c: Card) => !ranges.length || (c.e != null && ranges.some(([lo, hi]) => c.e! >= lo && c.e! <= hi));
+    // Within one row, a card only has to match one of the picked buttons. Across rows, it has to match every row.
+    const matches = (c: Card) => (!types.length || types.includes(c.t)) && (!doms.length || doms.some((d) => c.d.includes(d))) && costOk(c) && words.every((w) => norm(`${c.n} ${c.x} ${c.t}`).includes(w));
     pool = cards.filter((c) => allowed(c) && matches(c))
       .sort((a, b) => (a.e ?? 99) - (b.e ?? 99) || a.n.localeCompare(b.n));
     countEl.textContent = `${pool.length} ${pool.length === 1 ? 'card' : 'cards'} your deck can use.${pool.length ? ' Tap one to add it.' : ''}`;
@@ -456,7 +469,11 @@ const TYPES = [['', 'All'], ['Unit', 'Units'], ['Spell', 'Spells'], ['Gear', 'Ge
     document.querySelectorAll('[data-db-ld]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
     filterLegends();
   }));
-  filters.addEventListener('input', filterPool);
+  filters.addEventListener('input', (e) => {
+    const t = e.target as HTMLInputElement;
+    if (t.type === 'checkbox') tidyGroup(t.name, t);
+    filterPool();
+  });
   filters.addEventListener('submit', (e) => { e.preventDefault(); filterPool(); });
   more.addEventListener('click', () => renderPool(false));
 
@@ -475,6 +492,7 @@ const TYPES = [['', 'All'], ['Unit', 'Units'], ['Spell', 'Spells'], ['Gear', 'Ge
   .db-sec { margin-bottom: 36px; }
   .db-sec h2 { margin: 0 0 10px; font-size: 1.35rem; }
   .db-hint { margin: 0 0 12px; color: var(--muted); font-size: .92rem; }
+  .db-multi { margin: 0; font-size: .85rem; }
   /* Step 1: Legend gallery */
   .db-lfilters { display: grid; gap: 10px; margin-bottom: 14px; }
   .db-lq input, .db-filters input[type='search'], .db-actions select { width: 100%; min-height: 44px; padding: 8px 12px; border: 2px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); font: inherit; font-size: .95rem; }
