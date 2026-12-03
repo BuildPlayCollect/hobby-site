@@ -24,8 +24,8 @@ export const GAME = {
 
 // Regulation sets, newest first. `current: true` marks the one in use today.
 export const REGULATIONS = [
-  { name: 'Regulation M-D', from: '2026-12-02', to: '2027-03-03', current: false, notes: 'Adds 24 Pokémon and 4 new Mega Evolutions to M-C. The full list is not published yet.' },
-  { name: 'Regulation M-C', from: '2026-09-09', to: '2026-12-02', current: true, notes: 'Adds 29 Pokémon and 6 new Mega Evolutions to M-B.' },
+  { name: 'Regulation M-D', from: '2026-12-02', to: '2027-03-03', current: true, notes: 'Adds 24 Pokémon and 4 new Mega Evolutions to M-C. The full list is not published yet.' },
+  { name: 'Regulation M-C', from: '2026-09-09', to: '2026-12-02', current: false, notes: 'Adds 29 Pokémon and 6 new Mega Evolutions to M-B.' },
   { name: 'Regulation M-B', from: '2026-06-17', to: '2026-09-09', current: false, notes: 'Adds 22 Pokémon and 16 new Mega Evolutions to M-A. Used at the 2026 World Championships.' },
   { name: 'Regulation M-A', from: '2026-04-08', to: '2026-06-17', current: false, notes: 'The launch rules. Mega Evolution allowed for a set list of Pokémon.' },
 ];
@@ -44,20 +44,19 @@ export const REGULATION_SOURCES: Source[] = [
 
 // Upcoming big events (Regionals, Internationals, Worlds). Remove rows once they're over.
 export const EVENTS = [
-  { name: 'Stuttgart Regional', place: 'Stuttgart, Germany', from: '2026-11-28', to: '2026-11-29', reg: 'M-C' },
   { name: 'Las Vegas Regional', place: 'Las Vegas, USA', from: '2026-12-05', to: '2026-12-06', reg: 'M-C' },
   { name: 'Hong Kong Premier Ball League', place: 'Wan Chai, Hong Kong', from: '2026-12-05', to: '2026-12-05', reg: 'TBA' },
   { name: 'Singapore Premier Ball League', place: 'Singapore', from: '2026-12-12', to: '2026-12-12', reg: 'TBA' },
   { name: 'Philippines Premier Ball League', place: 'Pasay, Philippines', from: '2027-01-16', to: '2027-01-16', reg: 'TBA' },
-  { name: 'Atlanta Regional', place: 'Atlanta, USA', from: '2027-01-16', to: '2027-01-17', reg: 'TBA' },
-  { name: 'Sydney Regional', place: 'Sydney, Australia', from: '2027-01-16', to: '2027-01-17', reg: 'TBA' },
-  { name: 'Mérida Regional', place: 'Mérida, Mexico', from: '2027-01-23', to: '2027-01-24', reg: 'TBA' },
-  { name: 'Birmingham Regional', place: 'Birmingham, UK', from: '2027-01-30', to: '2027-01-31', reg: 'TBA' },
-  { name: 'Auckland Special Championship', place: 'Auckland, New Zealand', from: '2027-01-30', to: '2027-01-31', reg: 'TBA' },
-  { name: 'Seattle Regional', place: 'Seattle, USA', from: '2027-02-06', to: '2027-02-07', reg: 'TBA' },
-  { name: 'Europe International (EUIC)', place: 'London, UK', from: '2027-02-19', to: '2027-02-21', reg: 'TBA' },
-  { name: 'San Antonio Regional', place: 'San Antonio, USA', from: '2027-02-27', to: '2027-02-28', reg: 'TBA' },
-  { name: 'Santiago Regional', place: 'Santiago, Chile', from: '2027-02-27', to: '2027-02-28', reg: 'TBA' },
+  { name: 'Atlanta Regional', place: 'Atlanta, USA', from: '2027-01-16', to: '2027-01-17', reg: 'M-D' },
+  { name: 'Sydney Regional', place: 'Sydney, Australia', from: '2027-01-16', to: '2027-01-17', reg: 'M-D' },
+  { name: 'Mérida Regional', place: 'Mérida, Mexico', from: '2027-01-23', to: '2027-01-24', reg: 'M-D' },
+  { name: 'Birmingham Regional', place: 'Birmingham, UK', from: '2027-01-30', to: '2027-01-31', reg: 'M-D' },
+  { name: 'Auckland Special Championship', place: 'Auckland, New Zealand', from: '2027-01-30', to: '2027-01-31', reg: 'M-D' },
+  { name: 'Seattle Regional', place: 'Seattle, USA', from: '2027-02-06', to: '2027-02-07', reg: 'M-D' },
+  { name: 'Europe International (EUIC)', place: 'London, UK', from: '2027-02-19', to: '2027-02-21', reg: 'M-D' },
+  { name: 'San Antonio Regional', place: 'San Antonio, USA', from: '2027-02-27', to: '2027-02-28', reg: 'M-D' },
+  { name: 'Santiago Regional', place: 'Santiago, Chile', from: '2027-02-27', to: '2027-02-28', reg: 'M-D' },
   { name: 'Rio de Janeiro Regional', place: 'Rio de Janeiro, Brazil', from: '2027-03-06', to: '2027-03-07', reg: 'TBA' },
   { name: 'Toronto Regional', place: 'Toronto, Canada', from: '2027-04-03', to: '2027-04-04', reg: 'TBA' },
   { name: 'Lisbon Special Championship', place: 'Lisbon, Portugal', from: '2027-04-10', to: '2027-04-11', reg: 'TBA' },
@@ -80,6 +79,20 @@ export const EVENT_SOURCES: Source[] = [
 
 // Recent big results with the top 8 teams (Pokémon as Smogon/Showdown names, so icons and type colours work).
 export const RESULTS = [
+  {
+    name: 'Stuttgart Regional', place: 'Stuttgart, Germany', date: '2026-11-29', reg: 'M-C', players: '982 Masters',
+    source: { label: 'Victory Road: 2027 Stuttgart Regional', url: 'https://victoryroad.pro/2027-stuttgart/' },
+    top: [
+      { p: 'Koen van Cann', c: 'NLD', team: ['Raichu-Mega-Y', 'Salamence-Mega', 'Kingambit', 'Arcanine-Hisui', 'Sneasler', 'Rillaboom'] },
+      { p: 'Frederik Høj Nielsen', c: 'DNK', team: ['Charizard-Mega-Y', 'Primarina', 'Incineroar', 'Annihilape', 'Farigiraf', 'Venusaur'] },
+      { p: 'Antoine Guyader', c: 'FRA', team: ['Dragonite-Mega', 'Floette-Mega', 'Basculegion', 'Incineroar', 'Sneasler', 'Rillaboom'] },
+      { p: 'Federico Camporesi', c: 'ITA', team: ['Froslass-Mega', 'Salamence-Mega', 'Basculegion', 'Kingambit', 'Sneasler', 'Rillaboom'] },
+      { p: 'Luca Ceribelli', c: 'ITA', team: ['Charizard-Mega-Y', 'Incineroar', 'Farigiraf', 'Sylveon', 'Venusaur', 'Rhyperior'] },
+      { p: 'Matteo Ghisini', c: 'ITA', team: ['Staraptor-Mega', 'Glimmora-Mega', 'Kingambit', 'Volcarona', 'Dragapult', 'Rillaboom'] },
+      { p: 'Louis Fontvieille', c: 'FRA', team: ['Froslass-Mega', 'Garchomp-Mega-Z', 'Kingambit', 'Sneasler', 'Toxapex', 'Rillaboom'] },
+      { p: 'Marcus Koh', c: 'SGP', team: ['Charizard-Mega-Y', 'Salamence-Mega', 'Basculegion', 'Sneasler', 'Farigiraf', 'Mudsdale'] },
+    ],
+  },
   {
     name: 'Latin America International (LAIC)', place: 'São Paulo, Brazil', date: '2026-11-22', reg: 'M-C', players: '652 Masters',
     source: { label: 'Victory Road: 2027 LAIC', url: 'https://victoryroad.pro/2027-laic/' },
@@ -136,20 +149,7 @@ export const RESULTS = [
       { p: 'Luis Pérez', c: 'MEX', team: ['Charizard-Mega-Y', 'Garchomp-Mega-Z', 'Incineroar', 'Farigiraf', 'Sylveon', 'Venusaur'] },
     ],
   },
-  {
-    name: 'Nice Regional', place: 'Nice, France', date: '2026-10-18', reg: 'M-C', players: '862 Masters',
-    source: { label: 'Limitless VGC: Nice Regional standings', url: 'https://limitlessvgc.com/tournaments/446' },
-    top: [
-      { p: 'Louis Fontvieille', c: 'FRA', team: ['Raichu-Mega-X', 'Golisopod-Mega', 'Pelipper', 'Basculegion-F', 'Sneasler', 'Archaludon'] },
-      { p: 'Eduardo Cunha', c: 'PRT', team: ['Gengar-Mega', 'Garchomp-Mega-Z', 'Primarina', 'Incineroar', 'Vivillon', 'Rillaboom'] },
-      { p: 'Simone Sanvito', c: 'ITA', team: ['Tyranitar-Mega', 'Staraptor-Mega', 'Gholdengo', 'Milotic', 'Sinistcha', 'Excadrill'] },
-      { p: 'Francesco Pio Pero', c: 'ITA', team: ['Golisopod-Mega', 'Raichu-Mega-X', 'Basculegion-F', 'Sneasler', 'Pelipper', 'Archaludon'] },
-      { p: 'Ko Tsukide', c: 'GBR', team: ['Charizard-Mega-Y', 'Basculegion', 'Kingambit', 'Sneasler', 'Whimsicott', 'Garchomp'] },
-      { p: 'Riccardo Stellini', c: 'ITA', team: ['Camerupt-Mega', 'Raichu-Mega-Y', 'Incineroar', 'Farigiraf', 'Sylveon', 'Rillaboom'] },
-      { p: 'Giovanni Piscitelli', c: 'ITA', team: ['Charizard-Mega-Y', 'Basculegion', 'Kingambit', 'Sneasler', 'Whimsicott', 'Garchomp'] },
-      { p: 'Giuseppe Musicco', c: 'ITA', team: ['Dragonite-Mega', 'Floette-Mega', 'Gholdengo', 'Incineroar', 'Sneasler', 'Rillaboom'] },
-    ],
-  },
+
 ];
 
 // Smogon usage-stats formats to fetch. Change these when a new regulation starts.

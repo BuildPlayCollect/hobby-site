@@ -3,6 +3,22 @@
 // The top 8 of each event live in RESULTS; this list adds the rest of the published standings.
 export type TeamRow = { e: string; n: number; p: string; c: string; team: string[] };
 export const MORE_TEAMS: TeamRow[] = [
+  { e: "Stuttgart", n: 9, p: "Anton Glagow", c: "DEU", team: ["Charizard-Mega-Y", "Aerodactyl-Mega", "Kingambit", "Farigiraf", "Sylveon", "Garchomp"] },
+  { e: "Stuttgart", n: 10, p: "Alessio Ferrara", c: "ITA", team: ["Floette-Mega", "Salamence-Mega", "Kingambit", "Incineroar", "Sneasler", "Rillaboom"] },
+  { e: "Stuttgart", n: 11, p: "Adam Cherfaoui", c: "FRA", team: ["Raichu-Mega-Y", "Staraptor-Mega", "Gholdengo", "Arcanine-Hisui", "Milotic", "Rillaboom"] },
+  { e: "Stuttgart", n: 12, p: "Nikolaj Høj Nielsen", c: "DNK", team: ["Charizard-Mega-Y", "Primarina", "Incineroar", "Annihilape", "Farigiraf", "Venusaur"] },
+  { e: "Stuttgart", n: 13, p: "Louis Markl", c: "DEU", team: ["Raichu-Mega-Y", "Floette-Mega", "Basculegion", "Volcarona", "Incineroar", "Rillaboom"] },
+  { e: "Stuttgart", n: 14, p: "Naoya Takasago", c: "JPN", team: ["Charizard-Mega-Y", "Salamence-Mega", "Basculegion", "Kingambit", "Sneasler", "Whimsicott"] },
+  { e: "Stuttgart", n: 15, p: "Samuele Quaranta", c: "ITA", team: ["Delphox-Mega", "Dragonite-Mega", "Basculegion", "Kingambit", "Sneasler", "Rillaboom"] },
+  { e: "Stuttgart", n: 16, p: "Sebastian Ernst", c: "DEU", team: ["Blastoise-Mega", "Gardevoir-Mega", "Sneasler", "Whimsicott", "Armarouge", "Indeedee-F"] },
+  { e: "Stuttgart", n: 17, p: "Santiago Molina", c: "ESP", team: ["Golisopod-Mega", "Raichu-Mega-X", "Basculegion-F", "Sneasler", "Pelipper", "Archaludon"] },
+  { e: "Stuttgart", n: 18, p: "Giovanni Candigliota", c: "ITA", team: ["Charizard-Mega-Y", "Swampert-Mega", "Pelipper", "Farigiraf", "Grimmsnarl", "Archaludon"] },
+  { e: "Stuttgart", n: 19, p: "Karim Salem", c: "EGY", team: ["Floette-Mega", "Salamence-Mega", "Basculegion", "Incineroar", "Sneasler", "Rillaboom"] },
+  { e: "Stuttgart", n: 20, p: "Mark Mullender", c: "NLD", team: ["Raichu-Mega-Y", "Salamence-Mega", "Kingambit", "Arcanine-Hisui", "Sneasler", "Rillaboom"] },
+  { e: "Stuttgart", n: 21, p: "Roberto Parente", c: "ITA", team: ["Raichu-Mega-Y", "Staraptor-Mega", "Gholdengo", "Arcanine-Hisui", "Milotic", "Rillaboom"] },
+  { e: "Stuttgart", n: 22, p: "Paschalis Dermentzis", c: "GRC", team: ["Swampert-Mega", "Gengar-Mega", "Incineroar", "Politoed", "Archaludon", "Rillaboom"] },
+  { e: "Stuttgart", n: 23, p: "Armin Kämpf", c: "AUT", team: ["Floette-Mega", "Salamence-Mega", "Basculegion", "Kingambit", "Sneasler", "Rillaboom"] },
+  { e: "Stuttgart", n: 24, p: "Federico Masu", c: "ITA", team: ["Charizard-Mega-Y", "Swampert-Mega", "Pelipper", "Farigiraf", "Grimmsnarl", "Archaludon"] },
   { e: "LAIC", n: 9, p: "Federico Camporesi", c: "ITA", team: ["Froslass-Mega", "Salamence-Mega", "Sneasler", "Kingambit", "Volcarona", "Basculegion"] },
   { e: "LAIC", n: 10, p: "Gabriel Agati", c: "BRA", team: ["Gengar-Mega", "Ninetales-Alola", "Incineroar", "Sneasler", "Politoed", "Rillaboom"] },
   { e: "LAIC", n: 11, p: "Rohan Muthukumar", c: "USA", team: ["Raichu-Mega-Y", "Camerupt-Mega", "Incineroar", "Farigiraf", "Sylveon", "Rillaboom"] },

@@ -244,7 +244,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "S",
       "rank": 3,
-      "win": 64.5,
+      "win": 64.6,
       "proven": 50
     },
     "guide": {
@@ -293,8 +293,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "S",
       "rank": 19,
-      "win": 56.2,
-      "proven": 59
+      "win": 56.3,
+      "proven": 61
     },
     "guide": {
       "playstyle": "Scaling hero: weak early but gains movement and Voyage attack power as Voyage cards hit the discard; survive then overwhelm late.",
@@ -399,7 +399,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "D",
       "rank": 71,
-      "win": 36.0,
+      "win": 35.9,
       "proven": 34
     },
     "guide": {
@@ -447,7 +447,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "A",
       "rank": 26,
-      "win": 53.0,
+      "win": 53.1,
       "proven": 66
     },
     "guide": {
@@ -504,7 +504,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "D",
       "rank": 61,
-      "win": 42.2,
+      "win": 42.3,
       "proven": 57
     },
     "guide": {
@@ -556,8 +556,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "S",
       "rank": 6,
-      "win": 61.9,
-      "proven": 57
+      "win": 62.0,
+      "proven": 58
     },
     "guide": {
       "playstyle": "Aggressive, mobile melee hero with big attack values: hit hard, then retreat; uses the Jackalope as a harassing extension.",
@@ -605,8 +605,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "B",
       "rank": 38,
-      "win": 50.2,
-      "proven": 50
+      "win": 50.3,
+      "proven": 51
     },
     "guide": {
       "playstyle": "Zoning hunter who lays traps and uses ranged InGen Workers to control lanes and lure opponents into bad positions over a long game.",
@@ -649,7 +649,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "A",
       "rank": 23,
-      "win": 55.4,
+      "win": 55.5,
       "proven": 62
     },
     "guide": {
@@ -745,7 +745,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "D",
       "rank": 68,
-      "win": 39.4,
+      "win": 39.1,
       "proven": 29
     },
     "guide": {
@@ -842,7 +842,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "B",
       "rank": 27,
-      "win": 52.4,
+      "win": 52.5,
       "proven": 61
     },
     "guide": {
@@ -896,7 +896,7 @@ export const UM_FIGHTERS: UmFighter[] = [
       "tier": "D",
       "rank": 59,
       "win": 42.9,
-      "proven": 30
+      "proven": 31
     },
     "guide": {
       "playstyle": "Fundamentals-based melee hero with excellent mobility (can move through fighters), strong on most maps and against trapping heroes.",
@@ -1101,8 +1101,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/little-red",
     "tier": {
       "tier": "B",
-      "rank": 30,
-      "win": 51.8,
+      "rank": 29,
+      "win": 51.9,
       "proven": 68
     },
     "guide": {
@@ -1155,7 +1155,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "D",
       "rank": 52,
-      "win": 44.9,
+      "win": 44.8,
       "proven": 39
     },
     "guide": {
@@ -1239,7 +1239,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/yennenga",
     "tier": {
       "tier": "S",
-      "rank": 12,
+      "rank": 14,
       "win": 59.5,
       "proven": 60
     },
@@ -1292,8 +1292,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/achilles",
     "tier": {
       "tier": "S",
-      "rank": 13,
-      "win": 59.3,
+      "rank": 12,
+      "win": 59.6,
       "proven": 62
     },
     "guide": {
@@ -1340,7 +1340,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/bloody-mary",
     "tier": {
       "tier": "D",
-      "rank": 62,
+      "rank": 63,
       "win": 42.2,
       "proven": 46
     },
@@ -1394,7 +1394,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "S",
       "rank": 4,
-      "win": 64.1,
+      "win": 64.2,
       "proven": 51
     },
     "guide": {
@@ -1447,7 +1447,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "S",
       "rank": 11,
-      "win": 59.9,
+      "win": 59.8,
       "proven": 54
     },
     "guide": {
@@ -1495,8 +1495,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "A",
       "rank": 24,
-      "win": 54.8,
-      "proven": 63
+      "win": 54.6,
+      "proven": 64
     },
     "guide": {
       "playstyle": "Identity-juggling hero rotating Moon Knight (movement), Khonshu (attack) and Mr. Knight (defense); success comes from planning identity changes.",
@@ -1542,8 +1542,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/ghost-rider",
     "tier": {
       "tier": "D",
-      "rank": 66,
-      "win": 40.2,
+      "rank": 64,
+      "win": 40.5,
       "proven": 41
     },
     "guide": {
@@ -1636,8 +1636,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "S",
       "rank": 1,
-      "win": 68.8,
-      "proven": 26
+      "win": 68.5,
+      "proven": 27
     },
     "guide": {
       "playstyle": "Two-phase hero: survive her fragile first life behind the Hand, then resurrect with a reshuffled discard and empowered cards for the finish.",
@@ -1683,9 +1683,9 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/bullseye",
     "tier": {
       "tier": "D",
-      "rank": 63,
-      "win": 42.0,
-      "proven": 50
+      "rank": 62,
+      "win": 42.3,
+      "proven": 52
     },
     "guide": {
       "playstyle": "Long-range sniper who attacks from far away ignoring zones and slips out of reach; fragile if caught.",
@@ -1736,8 +1736,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/dr-sattler",
     "tier": {
       "tier": "B",
-      "rank": 36,
-      "win": 50.7,
+      "rank": 35,
+      "win": 50.8,
       "proven": 38
     },
     "guide": {
@@ -1785,7 +1785,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "S",
       "rank": 5,
-      "win": 63.0,
+      "win": 63.1,
       "proven": 48
     },
     "guide": {
@@ -1837,8 +1837,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "S",
       "rank": 16,
-      "win": 58.9,
-      "proven": 50
+      "win": 58.8,
+      "proven": 51
     },
     "guide": {
       "playstyle": "Trickster built on boost effects that trigger immediately, escapes, and placing himself anywhere when he boosts a maneuver.",
@@ -2081,7 +2081,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/black-widow",
     "tier": {
       "tier": "D",
-      "rank": 56,
+      "rank": 57,
       "win": 43.6,
       "proven": 53
     },
@@ -2134,7 +2134,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/black-panther",
     "tier": {
       "tier": "B",
-      "rank": 35,
+      "rank": 36,
       "win": 50.8,
       "proven": 56
     },
@@ -2230,9 +2230,9 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/spiderman",
     "tier": {
       "tier": "D",
-      "rank": 64,
+      "rank": 66,
       "win": 40.3,
-      "proven": 33
+      "proven": 34
     },
     "guide": {
       "playstyle": "Mobile, hard-hitting melee hero whose Spider-Sense reveals the printed value of incoming attacks; rewards players who know the opponent's deck.",
@@ -2283,9 +2283,9 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/doctor-strange",
     "tier": {
       "tier": "S",
-      "rank": 14,
-      "win": 59.3,
-      "proven": 39
+      "rank": 13,
+      "win": 59.5,
+      "proven": 40
     },
     "guide": {
       "playstyle": "Versatile ranged caster who manipulates decks, heals, and uses Dark Pact to recycle played cards at a health cost.",
@@ -2336,8 +2336,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "S",
       "rank": 10,
-      "win": 60.3,
-      "proven": 39
+      "win": 60.0,
+      "proven": 40
     },
     "guide": {
       "playstyle": "Offense-first bruiser with high attack and health whose Just Throw Something ability deals damage at range to pressure retreating opponents.",
@@ -2384,7 +2384,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "A",
       "rank": 20,
-      "win": 56.0,
+      "win": 55.9,
       "proven": 58
     },
     "guide": {
@@ -2431,8 +2431,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "S",
       "rank": 7,
-      "win": 61.7,
-      "proven": 57
+      "win": 61.5,
+      "proven": 58
     },
     "guide": {
       "playstyle": "Simple, mobile hero who gets +2 on attacks when he has not maneuvered, so he sets up position and then strikes; weak defense.",
@@ -2478,8 +2478,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/annie-christmas",
     "tier": {
       "tier": "B",
-      "rank": 34,
-      "win": 51.1,
+      "rank": 33,
+      "win": 51.3,
       "proven": 59
     },
     "guide": {
@@ -2527,7 +2527,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "S",
       "rank": 18,
-      "win": 57.6,
+      "win": 57.3,
       "proven": 53
     },
     "guide": {
@@ -2625,8 +2625,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/tomoe-gozen",
     "tier": {
       "tier": "B",
-      "rank": 29,
-      "win": 52.0,
+      "rank": 28,
+      "win": 52.1,
       "proven": 60
     },
     "guide": {
@@ -2678,7 +2678,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "D",
       "rank": 54,
-      "win": 44.3,
+      "win": 44.4,
       "proven": 36
     },
     "guide": {
@@ -2771,8 +2771,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "C",
       "rank": 45,
-      "win": 47.6,
-      "proven": 51
+      "win": 47.5,
+      "proven": 52
     },
     "guide": {
       "playstyle": "Straightforward hero powered by six glamour cards that grant flexible ongoing effects; discarded glamours pump some cards.",
@@ -2913,7 +2913,7 @@ export const UM_FIGHTERS: UmFighter[] = [
       "tier": "A",
       "rank": 21,
       "win": 55.8,
-      "proven": 44
+      "proven": 45
     },
     "guide": {
       "playstyle": "Slow-building melee hero: Source icons in her discard power up her cards, and at 7+ Source cards her effects become uncancellable; Ihuarraquax adds speed.",
@@ -2963,7 +2963,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "D",
       "rank": 50,
-      "win": 46.1,
+      "win": 46.2,
       "proven": 45
     },
     "guide": {
@@ -3009,7 +3009,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "S",
       "rank": 17,
-      "win": 57.9,
+      "win": 57.8,
       "proven": 50
     },
     "guide": {
@@ -3048,8 +3048,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "D",
       "rank": 55,
-      "win": 44.1,
-      "proven": 47
+      "win": 44.0,
+      "proven": 48
     },
     "guide": {
       "playstyle": "Control/efficiency caster who draws up to four cards at end of turn for steady card flow, at the risk of decking faster; has zone-wide chain lightning and an owl form to stay out of reach.",
@@ -3087,7 +3087,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "S",
       "rank": 15,
-      "win": 59.0,
+      "win": 59.1,
       "proven": 45
     },
     "guide": {
@@ -3127,7 +3127,7 @@ export const UM_FIGHTERS: UmFighter[] = [
       "tier": "S",
       "rank": 8,
       "win": 61.2,
-      "proven": 48
+      "proven": 50
     },
     "guide": {
       "playstyle": "Ranged pirate built around a doubloon economy: spend doubloons for extra actions, while many card effects fire unless the opponent pays him a ransom; Sea Dogs pin enemies in melee.",
@@ -3161,7 +3161,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "D",
       "rank": 51,
-      "win": 45.6,
+      "win": 45.7,
       "proven": 43
     },
     "guide": {
@@ -3247,9 +3247,9 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/loki",
     "tier": {
       "tier": "C",
-      "rank": 40,
-      "win": 49.4,
-      "proven": 48
+      "rank": 41,
+      "win": 49.3,
+      "proven": 49
     },
     "guide": {
       "playstyle": "Disruptive trickster whose Trick cards go into the opponent's hand when played, clogging it and increasing Loki's movement; discarded Tricks return to him.",
@@ -3286,8 +3286,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/leonardo",
     "tier": {
       "tier": "C",
-      "rank": 41,
-      "win": 49.3,
+      "rank": 39,
+      "win": 49.8,
       "proven": 32
     },
     "guide": {
@@ -3323,7 +3323,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "S",
       "rank": 9,
-      "win": 60.7,
+      "win": 60.5,
       "proven": 44
     },
     "guide": {
@@ -3360,8 +3360,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "A",
       "rank": 22,
-      "win": 55.5,
-      "proven": 40
+      "win": 55.6,
+      "proven": 42
     },
     "guide": {
       "playstyle": "Control/utility specialist who tucks invention/upgrade cards under himself for lasting attack, defense and scheme bonuses.",
@@ -3395,7 +3395,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/michelangelo",
     "tier": {
       "tier": "D",
-      "rank": 57,
+      "rank": 56,
       "win": 43.6,
       "proven": 25
     },
@@ -3431,9 +3431,9 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/shredder",
     "tier": {
       "tier": "B",
-      "rank": 28,
-      "win": 52.0,
-      "proven": 33
+      "rank": 31,
+      "win": 51.5,
+      "proven": 36
     },
     "guide": {
       "playstyle": "Positioning/control hero who places Foot soldiers to open attack angles for himself and Bebop & Rocksteady.",
@@ -3459,9 +3459,9 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/krang",
     "tier": {
       "tier": "C",
-      "rank": 39,
-      "win": 49.4,
-      "proven": 23
+      "rank": 40,
+      "win": 49.3,
+      "proven": 24
     },
     "guide": {
       "playstyle": "Push-your-luck hero who activates Doomsday Machines for more movement and rolls the Die of Ultimate Destruction for combat boosts; can deactivate machines to reroll.",
@@ -3497,8 +3497,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/muhammad-ali",
     "tier": {
       "tier": "B",
-      "rank": 33,
-      "win": 51.2,
+      "rank": 32,
+      "win": 51.3,
       "proven": 35
     },
     "guide": {
@@ -3563,7 +3563,7 @@ export const UM_FIGHTERS: UmFighter[] = [
     "tier": {
       "tier": "A",
       "rank": 25,
-      "win": 53.9,
+      "win": 53.8,
       "proven": 41
     },
     "guide": {
@@ -3600,9 +3600,9 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/rosie-the-riveter",
     "tier": {
       "tier": "B",
-      "rank": 31,
-      "win": 51.8,
-      "proven": 20
+      "rank": 34,
+      "win": 51.1,
+      "proven": 22
     },
     "guide": {
       "playstyle": "Ramp hero who powers up a four-part mech suit over turns; if all four are active at end of turn the suit shuts down, so she manages activation carefully with help from Wendy the Welder.",
@@ -3637,8 +3637,8 @@ export const UM_FIGHTERS: UmFighter[] = [
     "url": "https://www.the-unmatched.club/heroes/wyatt-earp",
     "tier": {
       "tier": "B",
-      "rank": 32,
-      "win": 51.3,
+      "rank": 30,
+      "win": 51.6,
       "proven": 46
     },
     "guide": {
@@ -3701,8 +3701,8 @@ export const UM_FIGHTERS: UmFighter[] = [
 export const UM_TIER_SOURCE = {
   "name": "Unmatched Fighter Chooser",
   "url": "https://unmatched.machaka.net/tiers",
-  "asOf": "2026-10-12",
-  "games": 77422,
+  "asOf": "2026-11-22",
+  "games": 79009,
   "from": "Tabletop League (formerly UMLeague) and UnmatchedRu, via The Unmatched Club"
 };
 
