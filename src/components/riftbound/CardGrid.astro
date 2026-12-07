@@ -12,6 +12,7 @@ const { cards, eager = 6, showSet = false, from } = Astro.props;
   {cards.map((c, i) => (
     <li class:list={{ 'rb-wide': c.landscape }}>
       <a href={from ? `${cardUrl(c)}?from=${from}` : cardUrl(c)}>
+        {c.banned && <em class="rb-ban">Banned</em>}
         <img src={c.img.s} srcset={`${c.img.s} 200w, ${c.img.n} 480w`} sizes="(max-width: 560px) 45vw, 200px"
           alt={`${c.name}, Riftbound card`} width={c.landscape ? 280 : 200} height={c.landscape ? 200 : 279}
           loading={i < eager ? 'eager' : 'lazy'} decoding="async" />
@@ -24,7 +25,7 @@ const { cards, eager = 6, showSet = false, from } = Astro.props;
 
 <style>
   .rb-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
-  .rb-grid a { display: grid; gap: 4px; color: var(--ink); text-decoration: none; }
+  .rb-grid a { position: relative; display: grid; gap: 4px; color: var(--ink); text-decoration: none; }
   .rb-grid a:hover strong { text-decoration: underline; }
   .rb-grid img { width: 100%; height: auto; aspect-ratio: 200 / 279; object-fit: cover; border-radius: 10px; background: var(--surface); box-shadow: var(--lift); }
   .rb-wide img { aspect-ratio: 279 / 200; }

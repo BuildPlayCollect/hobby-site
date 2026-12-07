@@ -6,7 +6,8 @@ import Base from '../../../../../../layouts/Base.astro';
 import CardsHead from '../../../../../../components/riftbound/CardsHead.astro';
 import CardGrid from '../../../../../../components/riftbound/CardGrid.astro';
 import Credit from '../../../../../../components/riftbound/Credit.astro';
-import { RB_CARDS, LEGENDS, BATTLEFIELDS, setOf, setUrl, cardUrl, bySetOrder, cardTextHtml, cardTextPlain, DOMAIN_COLOURS, RB_HUB, type RbCard } from '../../../../../../lib/riftbound';
+import { RB_CARDS, LEGENDS, BATTLEFIELDS, setOf, setUrl, cardUrl, bySetOrder, cardTextHtml, cardTextPlain, DOMAIN_COLOURS, RB_HUB, fmtDate, type RbCard } from '../../../../../../lib/riftbound';
+import { RB_BANNED } from '../../../../../../data/riftbound/banned';
 
 export function getStaticPaths() {
   return RB_CARDS.map((c) => ({ params: { set: c.set, num: c.num, slug: c.slug }, props: { c } }));
@@ -57,6 +58,7 @@ const description = `${c.name}: a Riftbound ${typeLine.toLowerCase()} from ${set
     <div class="rb-info">
       <h1>{c.name}</h1>
       <p class="rb-sub">{typeLine} · <a href={setUrl(c.set)}>{set.name}</a> #{c.number}</p>
+      {c.banned && <p class="rb-banned-note"><strong>Banned in Standard.</strong> You can't use this card in Standard decks. See <a href={RB_BANNED.sources[0].url}>Riot's ban list</a> (updated {fmtDate(RB_BANNED.updated)}).</p>}
 
       {c.text && <div class="rb-text" set:html={cardTextHtml(c.text)} />}
       {c.flavour && <p class="rb-flavour">{c.flavour}</p>}
@@ -149,6 +151,7 @@ const description = `${c.name}: a Riftbound ${typeLine.toLowerCase()} from ${set
   .rb-back { display: inline-block; margin-top: 8px; font-size: .9rem; font-weight: 700; }
   .rb-info h1 { margin: 0 0 4px; }
   .rb-sub { color: var(--muted); margin: 0 0 16px; }
+  .rb-banned-note { margin: 0 0 16px; padding: 10px 14px; border-left: 4px solid #c62828; border-radius: 8px; background: var(--surface); font-size: .92rem; }
   .rb-text { padding: 14px 16px; border: 2px solid var(--line); border-radius: 14px; background: var(--surface); line-height: 1.55; }
   .rb-text :global(.rb-kw) { font-weight: 800; }
   .rb-text :global(.rb-sym) { display: inline-block; padding: 0 6px; border-radius: 6px; background: var(--mark); color: #1b1a1f; font-size: .85em; font-weight: 700; }

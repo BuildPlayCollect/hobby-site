@@ -8,7 +8,7 @@ export function GET() {
   const rows = RB_CARDS.map((c) => ({
     n: c.name, b: main.has(c.id) ? 1 : 0, t: c.type, d: c.domains, s: c.set, no: c.number, u: cardUrl(c), i: c.img.s,
     x: [cardTextPlain(c.text), c.keywords.join(' '), c.tags.join(' '), c.artist ?? ''].join(' '),
-    e: c.energy, p: c.power, m: c.might, r: c.rarity, v: c.variant, w: c.landscape ? 1 : 0
+    e: c.energy, p: c.power, m: c.might, r: c.rarity, v: c.variant, w: c.landscape ? 1 : 0, ban: c.banned ? 1 : 0
   }));
   return new Response(JSON.stringify(rows), { headers: { 'Content-Type': 'application/json' } });
 }
