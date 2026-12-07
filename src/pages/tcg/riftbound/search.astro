@@ -5,7 +5,8 @@
 import Base from '../../../layouts/Base.astro';
 import CardsHead from '../../../components/riftbound/CardsHead.astro';
 import Credit from '../../../components/riftbound/Credit.astro';
-import { RB_SETS, RB_CARDS, TYPE_ORDER, typePlural, DOMAIN_COLOURS } from '../../../lib/riftbound';
+import { RB_SETS, RB_CARDS, TYPE_ORDER, typePlural, DOMAIN_COLOURS, fmtDate } from '../../../lib/riftbound';
+import { RB_BANNED } from '../../../data/riftbound/banned';
 
 const types = TYPE_ORDER.filter((t) => RB_CARDS.some((c) => c.type === t));
 const domains = Object.keys(DOMAIN_COLOURS).filter((d) => RB_CARDS.some((c) => c.domains.includes(d)));
@@ -14,7 +15,7 @@ const domains = Object.keys(DOMAIN_COLOURS).filter((d) => RB_CARDS.some((c) => c
   <CardsHead crumbs={[{ label: 'Search' }]} />
   <header class="page-head">
     <h1>Search Riftbound cards</h1>
-    <p>Type a card name or any words from a card's text (try <em>draw a card</em> or <em>Tank</em>), then narrow it down with the filters.</p>
+    <p>Type a card name or any words from a card's text (try <em>draw a card</em> or <em>Tank</em>), then narrow it down with the filters. Cards marked <strong>Banned</strong> can't be used in Standard decks (<a href={RB_BANNED.sources[0].url}>Riot's ban list</a>, updated {fmtDate(RB_BANNED.updated)}).</p>
   </header>
 
   <form class="rs-tools" data-rs-form role="search">
@@ -33,6 +34,9 @@ const domains = Object.keys(DOMAIN_COLOURS).filter((d) => RB_CARDS.some((c) => c
     <label><span class="sr-only">Energy cost</span>
       <select name="energy"><option value="">Any energy cost</option>{[0, 1, 2, 3, 4, 5, 6].map((n) => <option value={n}>{n === 6 ? '6 or more' : n} energy</option>)}</select>
     </label>
+    <label><span class="sr-only">Banned in Standard</span>
+      <select name="ban"><option value="">Banned or not</option><option value="yes">Banned only</option><option value="no">Hide banned cards</option></select>
+    </label>
     <label class="rs-toggle"><input type="checkbox" name="all" /> Show special versions too</label>
   </form>
 
@@ -45,7 +49,7 @@ const domains = Object.keys(DOMAIN_COLOURS).filter((d) => RB_CARDS.some((c) => c
 </Base>
 
 <script>
-  type Row = { n: string; b: number; t: string; d: string[]; s: string; no: string; u: string; i: string; x: string; e: number | null; v: string | null; w: number };
+  type Row = { n: string; b: number; t: string; d: string[]; s: string; no: string; u: string; i: string; x: string; e: number | null; v: string | null; w: number; ban: number };
   const form = document.querySelector<HTMLFormElement>('[data-rs-form]')!;
   const grid = document.querySelector<HTMLUListElement>('[data-rs-grid]')!;
   const count = document.querySelector<HTMLElement>('[data-rs-count]')!;
@@ -76,6 +80,7 @@ const domains = Object.keys(DOMAIN_COLOURS).filter((d) => RB_CARDS.some((c) => c
     name.textContent = r.n;
     const meta = document.createElement('span');
     meta.textContent = `${r.s.toUpperCase()} #${r.no} · ${r.t}${r.v ? ` · ${r.v}` : ''}`;
+    if (r.ban) { const tag = document.createElement('em'); tag.className = 'rb-ban'; tag.textContent = 'Banned'; a.append(tag); }
     a.append(img, name, meta);
     li.append(a);
     return li;
@@ -96,11 +101,14 @@ const domains = Object.keys(DOMAIN_COLOURS).filter((d) => RB_CARDS.some((c) => c
     const domain = String(f.get('domain') ?? '');
     const set = String(f.get('set') ?? '');
     const energy = String(f.get('energy') ?? '');
+    const ban = String(f.get('ban') ?? '');
     const all = f.has('all');
     hits = rows.filter((r) => {
       if (type && r.t !== type) return false;
       if (domain && !r.d.includes(domain)) return false;
       if (set && r.s !== set) return false;
+      if (ban === 'yes' && !r.ban) return false;
+      if (ban === 'no' && r.ban) return false;
       if (energy !== '' && !(energy === '6' ? (r.e ?? -1) >= 6 : r.e === Number(energy))) return false;
       if (!words.every((w) => r.hay.includes(w))) return false;
       // Without "special versions", show each card once (its main printing). Picking a set shows all of that set.
@@ -144,7 +152,7 @@ const domains = Object.keys(DOMAIN_COLOURS).filter((d) => RB_CARDS.some((c) => c
   .rs-toggle { display: flex; align-items: center; gap: 6px; font-size: .9rem; font-weight: 700; }
   .rs-count { color: var(--muted); font-size: .9rem; margin: 0 0 14px; }
   .rs-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
-  .rs-grid :global(a) { display: grid; gap: 4px; color: var(--ink); text-decoration: none; }
+  .rs-grid :global(a) { position: relative; display: grid; gap: 4px; color: var(--ink); text-decoration: none; }
   .rs-grid :global(img) { width: 100%; height: auto; aspect-ratio: 200 / 279; object-fit: cover; border-radius: 10px; background: var(--surface); box-shadow: var(--lift); }
   .rs-grid :global(.rs-wide img) { aspect-ratio: 279 / 200; }
   .rs-grid :global(strong) { font-size: .9rem; line-height: 1.25; }

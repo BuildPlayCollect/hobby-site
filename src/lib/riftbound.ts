@@ -1,6 +1,7 @@
 // riftbound.ts: helpers for the Riftbound card pages (/tcg/riftbound/cards, /legends, /battlefields, /search).
 // The card list itself is src/data/riftbound/cards.json, made by `npm run riftbound:data` from RiftHunt's API.
 import DATA from '../data/riftbound/cards.json';
+import { RB_BANNED } from '../data/riftbound/banned';
 
 export type RbSet = { code: string; name: string; fullName: string; kind: string; count: number; released: string | null };
 export type RbCard = {
@@ -12,7 +13,10 @@ export type RbCard = {
 };
 
 export const RB_SETS = DATA.sets as RbSet[];
-export const RB_CARDS = DATA.cards as RbCard[];
+// Banned in Standard: Riot's official list (src/data/riftbound/banned.ts) decides, matched on the card's base name,
+// so every printing of a banned card (alt arts too) is marked.
+const BANNED = new Set([...RB_BANNED.cards, ...RB_BANNED.battlefields]);
+export const RB_CARDS = (DATA.cards as RbCard[]).map((c) => ({ ...c, banned: BANNED.has(c.base) }));
 export const RB_FETCHED = DATA.fetched as string;
 export const RB_CHECKED = DATA.checked as string;
 
