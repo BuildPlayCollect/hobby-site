@@ -2,7 +2,7 @@
 // Base.astro: the frame around every page (header, menu, search, footer).
 // Each page puts its own content where <slot /> is.
 import { getCollection } from 'astro:content';
-import { SITE_NAME, SITE_TAGLINE, HOBBIES, TYPE_SLUGS } from '../data/site';
+import { SITE_NAME, SITE_TAGLINE, HOBBIES, TYPE_SLUGS, CF_ANALYTICS_TOKEN } from '../data/site';
 import AdSlot from '../components/AdSlot.astro';
 import Newsletter from '../components/Newsletter.astro';
 // Inter font, stored on our own site (no Google Fonts request).
@@ -359,5 +359,10 @@ const shareImage = new URL(image ?? '/share-preview-v2.png', Astro.site).href;
         }
       })();
     </script>
+    {/* Visitor counter (Cloudflare Web Analytics). It loads Cloudflare's own script file (no page code
+        of ours runs inline), counts the visit without cookies, and is allowed by the CSP in astro.config.mjs. */}
+    {CF_ANALYTICS_TOKEN && (
+      <script is:inline type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: CF_ANALYTICS_TOKEN })}></script>
+    )}
   </body>
 </html>
