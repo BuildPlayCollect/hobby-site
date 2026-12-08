@@ -45,6 +45,12 @@ export type TypeKey = keyof typeof TYPES;
 // 'https://app.kit.com/forms/1234567/subscriptions'. Until then the form shows "opening soon".
 export const NEWSLETTER_FORM_ACTION = 'https://app.kit.com/forms/10034575/subscriptions';
 
+// Visitor counts (Cloudflare Web Analytics). Paste the site token from the Cloudflare dashboard
+// (Analytics & Logs > Web Analytics > Manage site). The token is public, not a password: every
+// visitor's browser sees it. Leave it empty ('') to switch the counter off.
+// No cookies are used, so no cookie banner is needed.
+export const CF_ANALYTICS_TOKEN = '219a0068dd5647889bbf5bd1c03c94f2';
+
 // Where a tournament rulebook comes from (the badge on each rules page).
 export const SCOPE_LABEL: Record<string, string> = {
   official: 'Official',

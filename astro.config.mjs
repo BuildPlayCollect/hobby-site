@@ -20,13 +20,16 @@ export default defineConfig({
         "default-src 'self'",
         "img-src 'self' data: https:",
         "font-src 'self' data:",
-        "connect-src 'self'",
+        // cloudflareinsights.com receives the visitor counts (Cloudflare Web Analytics).
+        "connect-src 'self' https://cloudflareinsights.com",
         "form-action 'self' https://app.kit.com",
         "frame-src https://www.youtube-nocookie.com https://www.youtube.com",
         "base-uri 'self'",
         "object-src 'none'",
         'upgrade-insecure-requests',
       ],
+      // Cloudflare Web Analytics' counter script is the only outside script allowed to load.
+      scriptDirective: { resources: ["'self'", 'https://static.cloudflareinsights.com'] },
       // Our pages use small style="..." attributes (hobby colors), so inline styles stay allowed.
       styleDirective: { resources: ["'self'", "'unsafe-inline'"] },
     },
