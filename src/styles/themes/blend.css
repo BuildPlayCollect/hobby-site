@@ -1091,6 +1091,6 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 
 /* Brand pattern band above the footer: Echo's tentacle-curl pattern in its real colours (Blueprint Slate + Arcade Ember).
    Only scaled, never recoloured, so it looks the same in every colour theme. */
-.brand-band { height: 110px; margin-top: 72px; background: #4b607f url(/brand/pattern-curls.png) 0 0 / 170px auto repeat; }
+.brand-band { height: 56px; margin-top: 72px; background: #4b607f url(/brand/pattern-curls.png) 0 0 / 90px auto repeat; }
 .brand-band + .site-footer { margin-top: 0; border-top: 0; }
-@media (max-width: 600px) { .brand-band { height: 80px; margin-top: 48px; background-size: 130px auto; } }
+@media (max-width: 600px) { .brand-band { height: 44px; margin-top: 48px; background-size: 72px auto; } }
