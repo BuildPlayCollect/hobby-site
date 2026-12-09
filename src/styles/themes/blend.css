@@ -103,7 +103,7 @@ h1, h2 { font-family: var(--display); font-weight: 400; text-transform: uppercas
 .logo-mark { display: grid; place-items: center; width: 30px; height: 30px; background: var(--lime); color: #111110; font-family: var(--mono); font-weight: 700; font-size: .62rem; letter-spacing: 0; flex: none; transition: transform .2s; }
 .logo:hover .logo-mark { transform: rotate(90deg); }
 /* Brand logo picture: keep width auto so it never stretches. */
-.logo-img { display: block; height: 56px; width: auto; max-width: none; }
+.logo-img { display: block; height: 56px; aspect-ratio: 3093 / 1049; background: var(--logo, #f3701e); -webkit-mask: url(/brand/bpc-logo-192.png) center / contain no-repeat; mask: url(/brand/bpc-logo-192.png) center / contain no-repeat; }
 .main-nav { display: flex; align-items: center; gap: 0; margin-left: auto; height: 100%; }
 .nav-link, .nav-button { font: inherit; font-family: var(--mono); font-size: .76rem; text-transform: uppercase; letter-spacing: .06em; color: var(--ink); background: none; border: 0; padding: 0 12px; height: 100%; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; position: relative; }
 .nav-link::after, .nav-button::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: -1px; height: 3px; background: var(--ink); transform: scaleX(0); transform-origin: left; transition: transform .2s; }
@@ -1046,7 +1046,14 @@ a.tile.wiki-update:hover .wu-meta, a.tile.wiki-update:hover .wu-text { color: va
 /* Background doodles: a faint, hand-drawn hobby pattern behind every page.
    The SVG is only a stencil (mask), so its colour comes from the current colour theme. */
 body { position: relative; }
-body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: var(--c1); opacity: .09; -webkit-mask: url(/bg-doodles.svg) 0 0 / 420px 420px repeat; mask: url(/bg-doodles.svg) 0 0 / 420px 420px repeat; }
+/* Page background: the box-head pattern from Echo's brand guide, faint and in the theme's colour so text stays easy to read. */
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: var(--c1); opacity: .045; -webkit-mask: url(/brand/pattern-boxes-mask.png) 0 0 / 240px auto repeat; mask: url(/brand/pattern-boxes-mask.png) 0 0 / 240px auto repeat; }
+:root[data-theme="dark"] body::before { background: var(--c2); opacity: .05; }
+/* Logo colour per theme: the theme's strong colour on light pages, its bright colour on dark pages and in the dark footer.
+   Retro keeps the brand's own Arcade Ember orange everywhere. */
+:root { --logo: var(--c1); }
+:root[data-theme="dark"], .site-footer { --logo: var(--c2); }
+:root[data-colorway="retro"], :root[data-colorway="retro"] .site-footer { --logo: #f3701e; }
 :root[data-theme="dark"] body::before { background: var(--ink); opacity: .06; }
 @media (prefers-reduced-transparency: reduce) { body::before { display: none; } }
 
@@ -1089,8 +1096,3 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 /* Riftbound: a red "Banned" tag on cards banned in Standard (card grids, search and the deck builder). */
 .rb-ban { position: absolute; top: 6px; left: 6px; z-index: 1; padding: 2px 9px; border-radius: 999px; background: #c62828; color: #fff; font-style: normal; font-weight: 800; font-size: .72rem; letter-spacing: .02em; box-shadow: 0 1px 3px rgba(0, 0, 0, .35); pointer-events: none; }
 
-/* Brand pattern band above the footer: Echo's tentacle-curl pattern in its real colours (Blueprint Slate + Arcade Ember).
-   Only scaled, never recoloured, so it looks the same in every colour theme. */
-.brand-band { height: 56px; margin-top: 72px; background: #4b607f url(/brand/pattern-curls.png) 0 0 / 90px auto repeat; }
-.brand-band + .site-footer { margin-top: 0; border-top: 0; }
-@media (max-width: 600px) { .brand-band { height: 44px; margin-top: 48px; background-size: 72px auto; } }
