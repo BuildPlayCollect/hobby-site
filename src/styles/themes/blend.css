@@ -102,6 +102,8 @@ h1, h2 { font-family: var(--display); font-weight: 400; text-transform: uppercas
 .logo:hover { text-decoration: none; }
 .logo-mark { display: grid; place-items: center; width: 30px; height: 30px; background: var(--lime); color: #111110; font-family: var(--mono); font-weight: 700; font-size: .62rem; letter-spacing: 0; flex: none; transition: transform .2s; }
 .logo:hover .logo-mark { transform: rotate(90deg); }
+/* Brand logo picture: keep width auto so it never stretches. */
+.logo-img { display: block; height: 56px; width: auto; max-width: none; }
 .main-nav { display: flex; align-items: center; gap: 0; margin-left: auto; height: 100%; }
 .nav-link, .nav-button { font: inherit; font-family: var(--mono); font-size: .76rem; text-transform: uppercase; letter-spacing: .06em; color: var(--ink); background: none; border: 0; padding: 0 12px; height: 100%; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; position: relative; }
 .nav-link::after, .nav-button::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: -1px; height: 3px; background: var(--ink); transform: scaleX(0); transform-origin: left; transition: transform .2s; }
@@ -142,7 +144,7 @@ h1, h2 { font-family: var(--display); font-weight: 400; text-transform: uppercas
   .header-actions { margin-left: auto; }
   body.nav-open { overflow: hidden; }
 }
-@media (max-width: 430px) { .logo { font-size: 1.15rem; } .logo-mark { width: 26px; height: 26px; } .icon-btn { width: 34px; height: 34px; } .header-row { gap: 8px; } }
+@media (max-width: 430px) { .logo { font-size: 1.15rem; } .logo-mark { width: 26px; height: 26px; } .logo-img { height: 44px; } .icon-btn { width: 34px; height: 34px; } .header-row { gap: 8px; } }
 
 /* The old comic ticker isn't used here (the dateline replaces it). */
 .ticker { display: none; }
@@ -1086,3 +1088,9 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 
 /* Riftbound: a red "Banned" tag on cards banned in Standard (card grids, search and the deck builder). */
 .rb-ban { position: absolute; top: 6px; left: 6px; z-index: 1; padding: 2px 9px; border-radius: 999px; background: #c62828; color: #fff; font-style: normal; font-weight: 800; font-size: .72rem; letter-spacing: .02em; box-shadow: 0 1px 3px rgba(0, 0, 0, .35); pointer-events: none; }
+
+/* Brand pattern band above the footer: Echo's tentacle-curl pattern in its real colours (Blueprint Slate + Arcade Ember).
+   Only scaled, never recoloured, so it looks the same in every colour theme. */
+.brand-band { height: 56px; margin-top: 72px; background: #4b607f url(/brand/pattern-curls.png) 0 0 / 90px auto repeat; }
+.brand-band + .site-footer { margin-top: 0; border-top: 0; }
+@media (max-width: 600px) { .brand-band { height: 44px; margin-top: 48px; background-size: 72px auto; } }
