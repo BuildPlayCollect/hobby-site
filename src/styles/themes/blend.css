@@ -1088,3 +1088,9 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 
 /* Riftbound: a red "Banned" tag on cards banned in Standard (card grids, search and the deck builder). */
 .rb-ban { position: absolute; top: 6px; left: 6px; z-index: 1; padding: 2px 9px; border-radius: 999px; background: #c62828; color: #fff; font-style: normal; font-weight: 800; font-size: .72rem; letter-spacing: .02em; box-shadow: 0 1px 3px rgba(0, 0, 0, .35); pointer-events: none; }
+
+/* Brand pattern band above the footer: Echo's tentacle-curl pattern in its real colours (Blueprint Slate + Arcade Ember).
+   Only scaled, never recoloured, so it looks the same in every colour theme. */
+.brand-band { height: 110px; margin-top: 72px; background: #4b607f url(/brand/pattern-curls.png) 0 0 / 170px auto repeat; }
+.brand-band + .site-footer { margin-top: 0; border-top: 0; }
+@media (max-width: 600px) { .brand-band { height: 80px; margin-top: 48px; background-size: 130px auto; } }
