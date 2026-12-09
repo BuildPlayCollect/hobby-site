@@ -139,7 +139,7 @@ Every pull request that changes an article runs **Article checks** on GitHub (`.
 
 ## Google and SEO
 
-Every page tells search engines its title, description, official address (canonical) and share picture; articles also tell Google they're articles, who wrote them and when (all in `src/layouts/Base.astro` and `src/pages/articles/[id].astro`). `public/robots.txt` lets search engines read everything and points them to the sitemap. The default share picture is `public/share-preview-v2.png` (give it a new name whenever it changes, because Facebook keeps old pictures by name); an article with a cover image uses its cover instead. The full checklist for articles and the one-time Google Search Console steps are in the project's `resources/seo-guide.md`.
+Every page tells search engines its title, description, official address (canonical) and share picture; articles also tell Google they're articles, who wrote them and when (all in `src/layouts/Base.astro` and `src/pages/articles/[id].astro`). `public/robots.txt` lets search engines read everything and points them to the sitemap. The default share picture is `public/share-preview-v3.png` (give it a new name whenever it changes, because Facebook keeps old pictures by name); an article with a cover image uses its cover instead. The full checklist for articles and the one-time Google Search Console steps are in the project's `resources/seo-guide.md`.
 
 ## Esports rosters and the map planner
 
@@ -220,3 +220,13 @@ On a phone a bar at the bottom jumps between **Cards** and **your deck**.
 One thing to know: pictures and buttons that the page's script makes after it loads (like the champion tiles) don't get Astro's normal "scoped" styles, because Astro only tags the HTML it writes itself. That's why their CSS is wrapped in `:global(...)`.
 
 Card pages opened from **Legends**, **Battlefields** or **Search** now get `?from=legends` (or `battlefields`, `search`) on the end of their address. A small script on the card page reads it and points Next/Previous at the neighbours in that list instead of the set, lights up that tab, and makes the breadcrumbs lead back to the list. Search remembers its results in `sessionStorage` (this browser tab only) so the card page knows the order.
+
+## The brand logo (December 2026)
+
+Echo designed the Build Play Collect logo and brand guide. The site uses it in three places:
+
+- **Header and footer:** `public/brand/bpc-logo-96.png` and `bpc-logo-192.png` (the primary horizontal logo, only scaled down; the bigger one is for sharp phone screens).
+- **Tab icon and phone home-screen icons:** `public/favicon-48.png`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`. These follow the guide's Favicon page: the octopus mark on a Blueprint Slate (#4b607f) tile.
+- **Share picture:** `public/share-preview-v3.png`, the primary logo on Midnight Vault (#0b1426), like the guide's first page.
+
+Rule: the logo is never recoloured, redrawn, cropped, squashed or stretched. Only make it bigger or smaller, keeping its shape (that's why the CSS sets `height` and leaves `width: auto`). If a spot needs a version that isn't in the guide, ask Echo for one instead of making it. Why the PNG and not the SVG? The primary SVG export links three letters (B, D and O) to separate picture files, so on its own it shows broken letters.
