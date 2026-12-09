@@ -223,12 +223,11 @@ Card pages opened from **Legends**, **Battlefields** or **Search** now get `?fro
 
 ## The brand logo (December 2026)
 
-Echo designed the Build Play Collect logo and brand guide. The site uses it in three places:
+Echo designed the Build Play Collect logo and brand guide. The site uses it in these places:
 
-- **Header and footer:** `public/brand/bpc-logo-96.png` and `bpc-logo-192.png` (the primary horizontal logo, only scaled down; the bigger one is for sharp phone screens).
+- **Header and footer:** `public/brand/bpc-logo-192.png` (the primary horizontal logo). The CSS uses the picture as a *mask* (a stencil): the logo's shape cuts a hole and the theme colour shows through. That's how the logo changes colour with the colour theme without anyone redrawing it. The colour is the `--logo` setting in `blend.css`: the theme's strong colour on light pages, its bright colour on dark pages and in the footer, and the brand's own Arcade Ember orange in Retro.
+- **Page background:** the box-head pattern from the brand guide, `public/brand/pattern-boxes-mask.png`, also used as a stencil, in the theme colour at about 5% strength so text stays easy to read (`body::before` in `blend.css`).
 - **Tab icon and phone home-screen icons:** `public/favicon-48.png`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`. These follow the guide's Favicon page: the octopus mark on a Blueprint Slate (#4b607f) tile.
 - **Share picture:** `public/share-preview-v3.png`, the primary logo on Midnight Vault (#0b1426), like the guide's first page.
 
-- **Pattern band:** `public/brand/pattern-curls.png`, the guide's tentacle-curl pattern, shown as a strip above the footer (`.brand-band` in `blend.css`). Pages themselves stay calm so articles are easy to read.
-
-Rule: the logo is never recoloured, redrawn, cropped, squashed or stretched. Only make it bigger or smaller, keeping its shape (that's why the CSS sets `height` and leaves `width: auto`). If a spot needs a version that isn't in the guide, ask Echo for one instead of making it. Why the PNG and not the SVG? The primary SVG export links three letters (B, D and O) to separate picture files, so on its own it shows broken letters.
+Rule: the logo's shape is never redrawn, cropped, squashed or stretched; it only gets bigger or smaller (the CSS keeps its `aspect-ratio`). Its colour only changes to the theme colours, which Echo chose in December 2026. If a spot needs a version that isn't in the guide, ask Echo for one instead of making it. Why the PNG and not the SVG? The primary SVG export links three letters (B, D and O) to separate picture files, so on its own it shows broken letters.

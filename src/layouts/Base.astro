@@ -89,8 +89,8 @@ const shareImage = new URL(image ?? '/share-preview-v3.png', Astro.site).href;
     <header class="site-header">
       <div class="wrap header-row">
         <a class="logo" href="/" aria-label={`${SITE_NAME} home`}>
-          <!-- Echo's primary logo, used exactly as designed (only scaled down). Never recolour, crop or stretch it: see LEARN.md. -->
-          <img class="logo-img" src="/brand/bpc-logo-96.png" srcset="/brand/bpc-logo-96.png 1x, /brand/bpc-logo-192.png 2x" width="165" height="56" alt={SITE_NAME} />
+          <!-- Echo's primary logo. Its shape is never changed; its colour follows the colour theme (Echo's choice, Dec 2026). See LEARN.md. -->
+          <span class="logo-img" role="img" aria-label={SITE_NAME}></span>
         </a>
 
         <nav class="main-nav" id="main-nav" aria-label="Main">
@@ -167,14 +167,12 @@ const shareImage = new URL(image ?? '/share-preview-v3.png', Astro.site).href;
     </main>
     {showNewsletter && <div class="wrap"><Newsletter compact /></div>}
 
-    <!-- Brand pattern band (tentacle curls from Echo's brand guide), always in the brand's own colours. -->
-    <div class="brand-band" aria-hidden="true"></div>
     <footer class="site-footer">
       <div class="wrap footer-grid">
         <div>
           <a class="logo" href="/" aria-label={`${SITE_NAME} home`}>
-          <!-- Echo's primary logo, used exactly as designed (only scaled down). Never recolour, crop or stretch it: see LEARN.md. -->
-          <img class="logo-img" src="/brand/bpc-logo-96.png" srcset="/brand/bpc-logo-96.png 1x, /brand/bpc-logo-192.png 2x" width="165" height="56" alt={SITE_NAME} />
+          <!-- Echo's primary logo. Its shape is never changed; its colour follows the colour theme (Echo's choice, Dec 2026). See LEARN.md. -->
+          <span class="logo-img" role="img" aria-label={SITE_NAME}></span>
         </a>
           <p>{SITE_TAGLINE}</p>
         </div>
