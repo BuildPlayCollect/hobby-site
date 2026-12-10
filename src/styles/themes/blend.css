@@ -908,8 +908,8 @@ a.tile:hover { background: var(--surface); transform: translate(-2px, -2px); box
    c3 = soft colour (dark text on it).
    ===================================================================== */
 /* Retro light (Echo, Dec 2026): Blueprint Slate page from the brand guide, so the orange logo sits on its own brand colour.
-   Text is near-white (6:1 contrast on slate); cards are a slightly deeper slate; Midnight Vault is the main colour. */
-:root[data-colorway="retro"] { --bg: #4b607f; --surface: #415473; --surface-2: #3a4b68; --ink: #fbf6f0; --muted: #e8d8c9; --line: #e8d8c9; --soft-line: #5d7193; --c1: #0b1426; --c2: #f3701e; --c3: #e8d8c9; --mark: #f3701e; --wiki: #ffe2c9; --link: #fbf6f0; --foot: #0b1426; }
+   Text is near-white (6:1 contrast on slate); cards and dark tiles are deeper slates (not navy, which looked too heavy), outlines and shadows dark slate. */
+:root[data-colorway="retro"] { --bg: #4b607f; --surface: #415473; --surface-2: #3a4b68; --ink: #fbf6f0; --muted: #e8d8c9; --line: #26344a; --soft-line: #5d7193; --c1: #34465f; --c2: #f3701e; --c3: #e8d8c9; --mark: #f3701e; --wiki: #ffe2c9; --link: #fbf6f0; --foot: #2c3b52; }
 :root[data-colorway="retro"][data-theme="dark"] { --bg: #0b1426; --surface: #13203a; --surface-2: #1c2b48; --ink: #e8d8c9; --muted: #a9a49d; --line: #e8d8c9; --soft-line: #24355a; --c1: #4b607f; --wiki: #f3701e; --link: #e8d8c9; --foot: #070e1c; }
 
 /* The old colour names point at the colourway, so every coloured box follows it */
