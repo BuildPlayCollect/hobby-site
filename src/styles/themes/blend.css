@@ -1111,3 +1111,15 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
   .welcome-br { display: none; }
   .welcome-mark { width: 112px; }
 }
+
+/* Brand touches for the header and footer (Echo, Dec 2026), all in the theme's second colour (Arcade Ember orange in Retro).
+   Header: a thin brand-colour stripe along its bottom edge. */
+.site-header { border-bottom: 3px solid var(--c2); }
+/* Footer: matching stripe on top, the box-head pattern faintly in the background,
+   the octopus mark under the tagline, and the big outline words in the brand colour. */
+.site-footer { position: relative; overflow: hidden; border-top: 3px solid var(--c2) !important; }
+.site-footer::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: var(--c2); opacity: .07; -webkit-mask: url(/brand/pattern-boxes-mask.png) 0 0 / 200px auto repeat; mask: url(/brand/pattern-boxes-mask.png) 0 0 / 200px auto repeat; }
+.site-footer > .wrap { position: relative; }
+.footer-mark { display: block; width: 180px; aspect-ratio: 810.7 / 639.9; margin-top: 28px; background: var(--logo, #f3701e); -webkit-mask: url(/brand/bpc-mark.svg) center / contain no-repeat; mask: url(/brand/bpc-mark.svg) center / contain no-repeat; transform: rotate(-6deg); }
+.footer-word { -webkit-text-stroke-color: color-mix(in srgb, var(--c2) 45%, transparent); }
+@media (max-width: 699px) { .footer-mark { display: none; } }
