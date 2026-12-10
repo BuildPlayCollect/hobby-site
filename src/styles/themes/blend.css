@@ -1096,3 +1096,14 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 /* Riftbound: a red "Banned" tag on cards banned in Standard (card grids, search and the deck builder). */
 .rb-ban { position: absolute; top: 6px; left: 6px; z-index: 1; padding: 2px 9px; border-radius: 999px; background: #c62828; color: #fff; font-style: normal; font-weight: 800; font-size: .72rem; letter-spacing: .02em; box-shadow: 0 1px 3px rgba(0, 0, 0, .35); pointer-events: none; }
 
+
+/* Home headline with the octopus mark beside it (side by side on wider screens, mark on top on phones). */
+.welcome-head { display: flex; align-items: center; justify-content: center; gap: clamp(16px, 3vw, 36px); }
+.welcome-head h1 { margin: 0; text-align: left; max-width: none; }
+.welcome-mark { flex: none; width: clamp(150px, 17vw, 230px); aspect-ratio: 810.7 / 639.9; background: var(--logo, #f3701e); -webkit-mask: url(/brand/bpc-mark.svg) center / contain no-repeat; mask: url(/brand/bpc-mark.svg) center / contain no-repeat; }
+@media (max-width: 640px) {
+  .welcome-head { flex-direction: column; gap: 14px; }
+  .welcome-head h1 { text-align: center; max-width: 14ch; }
+  .welcome-br { display: none; }
+  .welcome-mark { width: 112px; }
+}
