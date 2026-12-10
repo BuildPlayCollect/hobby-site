@@ -1057,6 +1057,8 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 :root[data-theme="dark"], .site-footer { --logo: var(--c2); }
 :root[data-colorway="retro"], :root[data-colorway="retro"] .site-footer { --logo: #f3701e; }
 :root[data-theme="dark"] body::before { background: var(--ink); opacity: .06; }
+/* Retro light: the page is slate, so the box pattern needs a stronger dark-slate tint to show (still well behind the text). */
+:root[data-colorway="retro"]:not([data-theme="dark"]) body::before { background: #26344a; opacity: .2; }
 @media (prefers-reduced-transparency: reduce) { body::before { display: none; } }
 
 /* Home header slider: one big slide per hobby. A picture fills the slide when there is one;
