@@ -44,7 +44,6 @@ export const REGULATION_SOURCES: Source[] = [
 
 // Upcoming big events (Regionals, Internationals, Worlds). Remove rows once they're over.
 export const EVENTS = [
-  { name: 'Singapore Premier Ball League', place: 'Singapore', from: '2026-12-12', to: '2026-12-12', reg: 'TBA' },
   { name: 'Philippines Premier Ball League', place: 'Pasay, Philippines', from: '2027-01-16', to: '2027-01-16', reg: 'TBA' },
   { name: 'Atlanta Regional', place: 'Atlanta, USA', from: '2027-01-16', to: '2027-01-17', reg: 'M-D' },
   { name: 'Sydney Regional', place: 'Sydney, Australia', from: '2027-01-16', to: '2027-01-17', reg: 'M-D' },
@@ -77,6 +76,20 @@ export const EVENT_SOURCES: Source[] = [
 
 // Recent big results with the top 8 teams (Pokémon as Smogon/Showdown names, so icons and type colours work).
 export const RESULTS = [
+  {
+    name: 'Las Vegas Regional', place: 'Las Vegas, USA', date: '2026-12-06', reg: 'M-C', players: 'Masters count not posted',
+    source: { label: 'Victory Road: 2027 Las Vegas Regional', url: 'https://victoryroad.pro/2027-las-vegas/' },
+    top: [
+      { p: 'Raghav Malaviya', c: 'IND', team: ['Delphox-Mega', 'Garchomp-Mega-Z', 'Kingambit', 'Torkoal', 'Farigiraf', 'Venusaur'] },
+      { p: 'Ian Holdeman', c: 'USA', team: ['Froslass-Mega', 'Incineroar', 'Sneasler', 'Milotic', 'Garchomp', 'Rillaboom'] },
+      { p: 'Conner Pietrusinski', c: 'USA', team: ['Froslass-Mega', 'Salamence-Mega', 'Basculegion', 'Kingambit', 'Volcarona', 'Sneasler'] },
+      { p: 'Joseph Ugarte', c: 'USA', team: ['Charizard-Mega-Y', 'Incineroar', 'Farigiraf', 'Sylveon', 'Venusaur', 'Garchomp'] },
+      { p: 'Benny Vasquez', c: 'GTM', team: ['Delphox-Mega', 'Floette-Mega', 'Kingambit', 'Incineroar', 'Sneasler', 'Sinistcha'] },
+      { p: 'Ethan Rauchwerk', c: 'USA', team: ['Froslass-Mega', 'Raichu-Mega-Y', 'Sneasler', 'Milotic', 'Armarouge', 'Indeedee-F'] },
+      { p: 'Thomas Irwin', c: 'USA', team: ['Charizard-Mega-Y', 'Incineroar', 'Sneasler', 'Milotic', 'Dragapult', 'Rillaboom'] },
+      { p: 'Devyn Powers', c: 'USA', team: ['Swampert-Mega', 'Gengar-Mega', 'Pelipper', 'Grimmsnarl', 'Archaludon', 'Dragonite'] },
+    ],
+  },
   {
     name: 'Stuttgart Regional', place: 'Stuttgart, Germany', date: '2026-11-29', reg: 'M-C', players: '982 Masters',
     source: { label: 'Victory Road: 2027 Stuttgart Regional', url: 'https://victoryroad.pro/2027-stuttgart/' },
@@ -131,20 +144,6 @@ export const RESULTS = [
       { p: 'Nikola Zirdum', c: 'LUX', team: ['Floette-Mega', 'Salamence-Mega', 'Rillaboom', 'Basculegion', 'Kingambit', 'Sneasler'] },
       { p: 'Dennis Komen', c: 'DEU', team: ['Charizard-Mega-Y', 'Salamence-Mega', 'Basculegion', 'Kingambit', 'Whimsicott', 'Sneasler'] },
       { p: 'Alex Soto', c: 'ESP', team: ['Floette-Mega', 'Delphox-Mega', 'Sinistcha', 'Kingambit', 'Incineroar', 'Sneasler'] },
-    ],
-  },
-  {
-    name: 'Puebla Regional', place: 'Puebla, Mexico', date: '2026-10-25', reg: 'M-C', players: '333 Masters',
-    source: { label: 'Victory Road: 2027 Puebla Regional', url: 'https://victoryroad.pro/2027-puebla/' },
-    top: [
-      { p: 'Kyle Livinghouse', c: 'USA', team: ['Charizard-Mega-Y', 'Froslass-Mega', 'Sneasler', 'Kingambit', 'Whimsicott', 'Garchomp'] },
-      { p: 'Renzo Navarro', c: 'PER', team: ['Raichu-Mega-Y', 'Staraptor-Mega', 'Arcanine-Hisui', 'Gholdengo', 'Primarina', 'Rillaboom'] },
-      { p: 'Arthur Mosca', c: 'FRA', team: ['Staraptor-Mega', 'Tyranitar-Mega', 'Excadrill', 'Gholdengo', 'Milotic', 'Sinistcha'] },
-      { p: 'Zach Holowiak', c: 'USA', team: ['Raichu-Mega-Y', 'Blaziken-Mega', 'Sneasler', 'Kingambit', 'Primarina', 'Rillaboom'] },
-      { p: 'David Rodríguez', c: 'CRI', team: ['Charizard-Mega-Y', 'Garchomp', 'Sneasler', 'Kingambit', 'Whimsicott', 'Basculegion'] },
-      { p: 'Otoniel Longorio', c: 'MEX', team: ['Charizard-Mega-Y', 'Aerodactyl-Mega', 'Farigiraf', 'Kingambit', 'Sylveon', 'Garchomp'] },
-      { p: 'Chase Matteo', c: 'USA', team: ['Charizard-Mega-Y', 'Garchomp', 'Grimmsnarl', 'Archaludon', 'Pelipper', 'Venusaur'] },
-      { p: 'Luis Pérez', c: 'MEX', team: ['Charizard-Mega-Y', 'Garchomp-Mega-Z', 'Incineroar', 'Farigiraf', 'Sylveon', 'Venusaur'] },
     ],
   },
 
