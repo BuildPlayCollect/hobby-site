@@ -226,3 +226,7 @@ Laufey
 Spyro
 Witcher
 Holdeman
+Griselbrand
+Metroid
+Shiu
+Yuen
