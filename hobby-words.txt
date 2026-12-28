@@ -230,3 +230,6 @@ Griselbrand
 Metroid
 Shiu
 Yuen
+Kennen
+Riftbound
+Skydance
