@@ -28,7 +28,7 @@ Heads-up for Japan shoppers: the [Plus One Bit campaign](https://beyblade.takara
 
 ## Tamiya
 
-Mini 4WD collectors, meet your new barnyard buddy. Tamiya's [2027 zodiac Mini 4WD](https://www.tamiya.com/japan/products/95721/index.html) (item 95721) celebrates the Year of the Goat and costs 1,650 yen including tax. Tamiya hasn't listed a release date on the page yet.
+Mini 4WD collectors, meet your new barnyard buddy. Tamiya's [2027 zodiac Mini 4WD](https://www.tamiya.com/japan/products/95721/index.html) (item 95721) celebrates the Year of the Goat and costs 1,650 yen including tax. Tamiya's page says it went on sale around December 12, so it may already be in Japanese shops.
 
 ## Consoles
 
@@ -53,3 +53,5 @@ Victory Road posted the full write-up for the [Singapore Premier Ball League](ht
 3. Nintendo: [Try before you buy with these free game demos!](https://www.nintendo.com/us/whatsnew/try-before-you-buy-with-these-free-game-demos-dec-2026/) (December 25, 2026)
 4. One Piece Card Game: [Comprehensive Rules](https://en.onepiece-cardgame.com/pdf/rule_comprehensive.pdf?20261224) (December 24, 2026) and [EB-06](https://en.onepiece-cardgame.com/products/eb06.html)
 5. Victory Road: [2027 Singapore PBL](https://victoryroad.pro/2027-singapore-pbl/) and [2027 season calendar](https://victoryroad.pro/2027-season-calendar/)
+
+*Correction, December 31, 2026: we said Tamiya hadn't listed a release date for the 2027 zodiac Mini 4WD. Its product page gives a release of around December 12, 2026.*
